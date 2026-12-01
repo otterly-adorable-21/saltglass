@@ -360,7 +360,7 @@ const BEAST_ART = {
   virgo:       { kind: 'nautilus', img: 'img/beasts/virgo.webp', cut: 'img/cut/virgo.webp', faces: 'left' },
   libra:       { kind: 'fish',     img: 'img/beasts/libra.webp', cut: 'img/cut/libra.webp', faces: 'right' },
   scorpio:     { kind: 'serpent',  img: 'img/beasts/scorpio.webp', cut: 'img/cut/scorpio.webp', faces: 'left' },
-  gap:         { kind: 'counter',  img: '' },
+  gap:         { kind: 'counter',  img: 'img/beasts/gap.webp', cut: 'img/cut/gap.webp', faces: 'right' },
   sagittarius: { kind: 'jelly',    img: 'img/beasts/sagittarius.webp', cut: 'img/cut/sagittarius.webp', faces: 'right' },
   capricorn:   { kind: 'whale',    img: 'img/beasts/capricorn.webp', cut: 'img/cut/capricorn.webp', faces: 'left' },
   aquarius:    { kind: 'whale',    img: 'img/beasts/aquarius.webp', cut: 'img/cut/aquarius.webp', faces: 'left' },
